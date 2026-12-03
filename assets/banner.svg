@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
+  <title id="title">Роман Воробьев — Full-stack developer</title>
+  <desc id="desc">10+ лет создаю веб-приложения. PHP, JavaScript, Node.js, Vue и React.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#0B1020"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A371F7"/><stop offset="1" stop-color="#2F81F7"/>
+    </linearGradient>
+    <radialGradient id="violetGlow">
+      <stop offset="0" stop-color="#6E40C9" stop-opacity=".52"/><stop offset="1" stop-color="#6E40C9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow">
+      <stop offset="0" stop-color="#1F6FEB" stop-opacity=".42"/><stop offset="1" stop-color="#1F6FEB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1.2" fill="#FFFFFF" fill-opacity=".05"/>
+    </pattern>
+    <clipPath id="roundClip"><rect width="1280" height="340" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#roundClip)">
+    <rect width="1280" height="340" fill="url(#base)"/>
+    <ellipse cx="190" cy="22" rx="430" ry="260" fill="url(#violetGlow)"/>
+    <ellipse cx="1120" cy="335" rx="440" ry="280" fill="url(#blueGlow)"/>
+    <rect width="1280" height="340" fill="url(#dots)"/>
+    <rect x="64" y="104" width="6" height="132" rx="3" fill="url(#accent)"/>
+    <text x="96" y="124" fill="#A371F7" font-family="SF Pro Display, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3.5">FULL-STACK DEVELOPER</text>
+    <text x="94" y="184" fill="#F0F6FC" font-family="SF Pro Display, Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1">Роман Воробьев</text>
+    <text x="97" y="222" fill="#C9D1D9" font-family="SF Pro Display, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400">10+ лет создаю веб-приложения</text>
+    <text x="97" y="254" fill="#8B949E" font-family="SF Mono, ui-monospace, Menlo, Consolas, monospace" font-size="15">PHP · JavaScript · Node.js · Vue · React</text>
+    <rect x="918" y="76" width="298" height="188" rx="12" fill="#161B22" fill-opacity=".92" stroke="#30363D"/>
+    <path d="M930 76h274a12 12 0 0 1 12 12v22H918V88a12 12 0 0 1 12-12Z" fill="#21262D"/>
+    <circle cx="940" cy="93" r="5" fill="#FF5F56"/><circle cx="958" cy="93" r="5" fill="#FFBD2E"/><circle cx="976" cy="93" r="5" fill="#27C93F"/>
+    <g font-family="SF Mono, ui-monospace, Menlo, Consolas, monospace" font-size="13">
+      <text x="942" y="132" fill="#8B949E">$ whoami</text>
+      <text x="942" y="156" fill="#58A6FF">roman.vorobiev</text>
+      <text x="942" y="188" fill="#8B949E">$ stack --focus</text>
+      <text x="942" y="212" fill="#3FB950">php · vue · node</text>
+      <text x="942" y="244" fill="#D29922">open to projects_</text>
+    </g>
+  </g>
+</svg>
