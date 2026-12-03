@@ -49,6 +49,20 @@
 - отдаёт метрики и дашборд: Prometheus, Grafana, Loki, Alloy;
 - разворачивается на Windows 11 + NVIDIA, Linux + NVIDIA/AMD; macOS Apple Silicon — экспериментально.
 
+<details>
+<summary><b>Посмотреть интерфейс model-depot</b></summary>
+
+<p><img src="assets/model-depot/models.jpg" alt="model-depot: список моделей и статусы" width="100%"></p>
+<p><sub>Список моделей: статусы, квантование и переключение.</sub></p>
+
+<p><img src="assets/model-depot/performance.jpg" alt="model-depot: производительность GPU и CPU" width="100%"></p>
+<p><sub>Производительность: GPU, CPU, память и сеть.</sub></p>
+
+<p><img src="assets/model-depot/grafana.jpg" alt="model-depot: дашборд Grafana" width="100%"></p>
+<p><sub>Grafana: загрузка моделей, токены и задержки.</sub></p>
+
+</details>
+
 Репозиторий пока закрыт.
 
 ## Технологии
