@@ -1,14 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg">
-  <img src="assets/banner-light.svg" alt="Роман Воробьев — full-stack разработчик, 10+ лет в веб-разработке" width="100%">
-</picture>
+<img src="assets/banner.svg" alt="Роман Воробьев — фулстек-разработчик, 10+ лет в веб-разработке" width="100%">
 
 ![Опыт](https://img.shields.io/badge/experience-10%2B%20years-2ea043?style=flat-square)
 ![Фокус](https://img.shields.io/badge/focus-full--stack-8957e5?style=flat-square)
 ![Статус](https://img.shields.io/badge/status-open%20to%20projects-0a66c2?style=flat-square)
 
+[![Сайт](https://img.shields.io/badge/сайт-резюме-ffb42e?style=flat-square&logo=googlechrome&logoColor=black)](https://rusgosunagib.github.io/)
 [![Email](https://img.shields.io/badge/email-gtWorobei%40yandex.ru-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gtWorobei@yandex.ru)
 [![Habr Career](https://img.shields.io/badge/Habr%20Career-резюме-2d9cdb?style=flat-square)](https://career.habr.com/roman-vorobiev)
 [![GitHub](https://img.shields.io/badge/GitHub-RusGosuNagib-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RusGosuNagib)
@@ -171,12 +169,8 @@
 
 Открыт к интересным проектам и предложениям о сотрудничестве.
 
+Резюме и портфолио — на [rusgosunagib.github.io](https://rusgosunagib.github.io/).
+
 [![Email](https://img.shields.io/badge/email-gtWorobei%40yandex.ru-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gtWorobei@yandex.ru)
 [![Habr Career](https://img.shields.io/badge/Habr%20Career-резюме-2d9cdb?style=flat-square)](https://career.habr.com/roman-vorobiev)
 [![GitHub](https://img.shields.io/badge/GitHub-RusGosuNagib-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RusGosuNagib)
-
-<!--
-Когда визитка будет опубликована, раскомментируй ссылку:
-
-[![Сайт-визитка](https://img.shields.io/badge/сайт-визитка-2ea043?style=flat-square)](https://rusgosu.github.io/)
--->
