@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Роман Воробьев — фулстек-разработчик, 10+ лет в веб-разработке" width="100%">
+<img src="assets/banner-cyber.svg" alt="Роман Воробьев — фулстек-разработчик, 10+ лет в веб-разработке" width="100%">
 
 ![Опыт](https://img.shields.io/badge/experience-10%2B%20years-2ea043?style=flat-square)
 ![Фокус](https://img.shields.io/badge/focus-full--stack-8957e5?style=flat-square)
