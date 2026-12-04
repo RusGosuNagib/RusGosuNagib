@@ -1,3 +1,5 @@
+<p align="right"><sub><b>RU</b> · <a href="README.en.md">EN</a></sub></p>
+
 <div align="center">
 
 <img src="assets/banner-cyber.svg" alt="Роман Воробьев — фулстек-разработчик, 10+ лет в веб-разработке" width="100%">
